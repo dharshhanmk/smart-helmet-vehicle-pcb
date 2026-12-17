@@ -1,0 +1,12 @@
+# KiCad lock files, backups and local settings
+*.lck
+~*
+.history/
+*-backups/
+fp-info-cache
+*.kicad_prl
+# autorouter temp files
+temp-freerouting.*
+*.ses
+# drill files copied in the root (the real ones are in gerbers/)
+/*.drl
